@@ -1,0 +1,15 @@
+{
+  "name": "dbd-killer-tracker",
+  "version": "1.0.0",
+  "description": "Discord bot do śledzenia statystyk killerów w Dead by Daylight",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": ["discord", "bot", "dbd", "dead by daylight"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
